@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conway's Game of Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Conway's Game of Life</h1>
+
+    <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="stopBtn" style="display:none;">Stop</button>
+        <button id="randomBtn" class="secondary">Randomize</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+        <span>Speed: <input type="range" id="speedRange" min="10" max="500" value="100"></span>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    
+    <div class="info">Click or drag on the grid to draw cells manually.</div>
+
+    <script src="./script.js">
+       
+    </script>
+</body>
+</html>
